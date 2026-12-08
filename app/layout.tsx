@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Ugep Property Hub | Property & Borehole Services",
-  description: "A local property marketplace and borehole services agency serving Ugep and surrounding communities.",
+  description: "A full-service property agency coordinating land sales, home sales, rentals and borehole services in Ugep and surrounding communities.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
