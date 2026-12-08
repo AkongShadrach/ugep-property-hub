@@ -5,13 +5,13 @@ A presentation-ready Next.js prototype for a proposed Ugep-based property market
 ## What is included
 
 - Responsive public-facing agency website
-- Sample property marketplace with category and keyword filters
-- Property detail modal and save/favourite interaction
-- Property submission form (demo interaction only)
+- Agency-managed sample property listings with category and keyword filters
+- Property detail modal with a contextual enquiry path
+- Private property submission enquiry form (demo interaction only)
 - General customer enquiry form (demo interaction only)
 - Borehole service request form (demo interaction only)
-- Administrative dashboard preview with sample operational data
-- Mobile navigation and responsive layouts
+- Responsive desktop and mobile navigation
+- Responsive layouts for phones, tablets and desktop
 
 ## Important prototype limitations
 
@@ -23,7 +23,7 @@ This is a **front-end presentation prototype**, not a production marketplace.
 - There is no Supabase database or file storage connected.
 - There is no payment integration or real payment processing.
 - Property title, ownership, boundaries, prices and availability are not verified.
-- The sample contact details are placeholders.
+- The prototype intentionally does not publish owner names, owner phone numbers, precise property addresses or GPS coordinates.
 - The temporary name "Ugep Property Hub" is not a registered or approved company name.
 
 Do not use the prototype to collect real customer personal information or accept payments.
@@ -47,15 +47,16 @@ Open http://localhost:3000.
 
 ## Recommended next production milestones
 
-1. Agree on the final company and brand identity.
-2. Create a separate Supabase project for this business.
-3. Implement authentication and roles: platform owner/admin, operations partner, listing agent and customer.
-4. Add database-backed property submissions, review, approval and status management.
-5. Add secure image uploads and property document handling.
-6. Add enquiry, inspection and borehole service workflows.
-7. Implement secure payment processing only after commercial terms and compliance are settled.
-8. Add audit logs, privacy controls, terms, and operational reporting.
-9. Verify relevant property agency and borehole-sector regulatory requirements before launch.
+1. Complete and review the public-facing website and its mobile experience.
+2. Create a separate Supabase project for this business after the prototype is approved.
+3. Implement private authentication and roles for agency administrators and operations staff.
+4. Add database-backed property submissions, review, approval and listing status management.
+5. Add secure image uploads and private property-document handling.
+6. Build agency-controlled enquiries, scheduled inspections, attendance records and follow-up workflows.
+7. Build borehole service request, site assessment and job tracking workflows.
+8. Add audit logs, privacy controls, terms and operational reporting.
+9. Review applicable property agency and borehole-sector requirements before public launch.
+10. Implement payment processing only after commercial terms, fees and compliance are settled.
 
 ## Project structure
 
