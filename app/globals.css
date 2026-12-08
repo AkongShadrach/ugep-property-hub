@@ -7,3 +7,5 @@
 /* Accessible responsive navigation */
 .menuToggle,.mobileNav{display:none}
 @media(max-width:650px){.desktopCta{display:none}.menuToggle{display:inline-flex;align-items:center;justify-content:center;background:var(--navy);color:#fff;width:42px;height:42px;padding:0;font-size:20px;border-radius:6px}.mobileNav{display:flex;flex-direction:column;gap:0;padding:5px 16px 16px;background:#fff;border-top:1px solid var(--line);box-shadow:0 12px 18px #102c3a12}.mobileNav a{padding:13px 4px;border-bottom:1px solid var(--line);font-size:13px;color:var(--navy)}.mobileNav .gold{margin-top:12px}}
+
+.enquiryContext{background:#edf4ef;padding:12px 14px;border-left:3px solid var(--green);color:var(--navy)!important}.enquiryContext strong{font-weight:700}
