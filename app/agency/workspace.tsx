@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { signOutAction } from "./actions";
 
 type Property = { ref: string; title: string; type: string; status: string; area: string; price: string; owner: string; phone: string };
 const initial: Property[] = [
@@ -12,7 +13,7 @@ const initial: Property[] = [
 const tabs = ["Overview", "Properties", "Enquiries", "Inspections", "Borehole jobs"] as const;
 type Tab = typeof tabs[number];
 
-export default function AgencyWorkspacePage() {
+export default function AgencyWorkspacePage({ staffName, staffRole }: { staffName: string; staffRole: string }) {
   const [tab, setTab] = useState<Tab>("Overview");
   const [filter, setFilter] = useState("All");
   const [properties, setProperties] = useState(initial);
@@ -29,10 +30,10 @@ export default function AgencyWorkspacePage() {
       <a className="agencyBrand" href="/">UPH<span>●</span><small>AGENCY WORKSPACE</small></a>
       <div className="agencySideLabel">WORKSPACE</div>
       {tabs.map(item => <button key={item} className={tab === item ? "agencyNav active" : "agencyNav"} onClick={() => { setTab(item); setNotice(""); }}>{item}</button>)}
-      <div className="agencySideFoot"><span className="agencyAvatar">A</span><div><b>Agency team</b><small>Prototype workspace</small></div></div>
+      <div className="agencySideFoot"><span className="agencyAvatar">{staffName.slice(0,1).toUpperCase()}</span><div><b>{staffName}</b><small>{staffRole.replaceAll("_"," ")}</small></div></div>
     </aside>
     <section className="agencyMain">
-      <header className="agencyTop"><div><span className="agencyEyebrow">UGEP PROPERTY HUB / OPERATIONS</span><h1>{tab}</h1></div><a href="/" className="agencyBack">View public website ↗</a></header>
+      <header className="agencyTop"><div><span className="agencyEyebrow">UGEP PROPERTY HUB / OPERATIONS</span><h1>{tab}</h1></div><div className="agencyHeaderActions"><a href="/" className="agencyBack">View public website ↗</a><form action={signOutAction}><button className="agencySignOut" type="submit">Sign out</button></form></div></header>
       <div className="agencyNotice"><b>Prototype workspace only.</b> This page has no authentication or database connection. All records below are fictional examples. Do not enter real owner, customer or payment information here.</div>
       {notice && <div className="agencyToast">{notice}</div>}
       {tab === "Overview" && <>
