@@ -1,0 +1,8 @@
+UGEP PROPERTY HUB — BETA PROTOTYPE
+Temporary presentation brand only. Not a registered company name.
+
+This is a Next.js frontend prototype for a proposed Ugep property and borehole services agency.
+See README.md for setup, deployment and production limitations.
+
+No live backend, authentication, real customer data collection, title verification or payment processing is connected.
+All properties and admin metrics are fictional demo content.
